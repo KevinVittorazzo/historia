@@ -1,6 +1,6 @@
 * ### Language
-  * [Português](pt-br)
-  * [English](en)
+  * [Português](#pt-br)
+  * [English](#en)
 
 <hr style="color: black; height: 5px; width: 100%">
 
@@ -11,9 +11,9 @@
 <br>
 
 ### Index
-  * [Basics](basics)
-  * [About](about)
-  * [Versions and Visualization](versions-and-visualization)
+  * [Basics](#basics)
+  * [About](#about)
+  * [Versions and Visualization](#versions-and-visualization)
 
 <br>
 
@@ -29,7 +29,7 @@ This project was a demonstration about the introdutory HTML and CSS resources. T
 
 <br>
 
-### Visualização e versões
+### Versions and Visualization
 
 To access the site:
 https://kevinvittorazzo.github.io/historia/
@@ -46,19 +46,19 @@ Initial branch: historia-1.0.0
 <br>
 
   ### Índice
-  * [Informações Básicas](informações-básicas)
-  * [Sobre](sobre)
-  * [Versões e visualização](visualização-e-versões)
+  * [Informações Básicas](#informações-básicas)
+  * [Sobre](#sobre)
+  * [Versões e visualização](#visualização-e-versões)
 
 <br>
 
-  ### Informações Básicas:
+  ### Informações Básicas
   * ![Linguagem Principal](https://shields.io/badge/Languagem_Principal-HTML_CSS-blue)
   * ![Último Commit](https://shields.io/badge/Último_commit-7_Dez_2021-green)
 
 <br>
 
-### Sobre:
+### Sobre
 
 Este projeto visa demonstrar a evolução na utilização de recursos de HTML e CSS no nível iniciante aprendidos durante as aulas do 1° ano do ***Técnico em Informática para a Internet Integrado ao Ensino Médio no Instituto Federal de São Paulo, Campus Guarulhos***
 
